@@ -1,0 +1,53 @@
+storage:
+  type: sqlite            # sqlite | mysql (смена требует перезапуска)
+  sqlite-file: data.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: minecraft
+    user: root
+    password: ''
+    use-ssl: false
+
+rewards:
+  timezone: Europe/Moscow
+  prize-pool: 2500
+  top-size: 10
+  # Если сервер был выключен в 00:00 — выдать пропущенную выплату (одну) при запуске
+  catch-up-missed: true
+  weekly-reset: true
+
+investing:
+  click-cooldown-ms: 200
+  shift-left-amount: 5
+  shift-right-amount: 10
+
+menu-animation: true
+animation-period-ticks: 2
+
+gunpowder:
+  require-player-kill: true
+
+# Радиус = base-radius + уровень * radius-per-level (размер границы = радиус * 2)
+# ВНИМАНИЕ: при запуске плагин выставит эти значения. Подгоните base-radius под свой сервер.
+world-border:
+  enabled: true
+  transition-seconds: 30
+  worlds:
+    world:
+      base-radius: 5000
+      radius-per-level: 250
+    world_nether:
+      base-radius: 1500
+      radius-per-level: 100
+    world_the_end:
+      base-radius: 3000
+      radius-per-level: 250
+
+sounds:
+  open: minecraft:block.amethyst_block.chime
+  frame: minecraft:entity.experience_orb.pickup
+  invest: minecraft:entity.experience_orb.pickup
+  error: minecraft:entity.villager.no
+  level-up: minecraft:ui.toast.challenge_complete
+  payout: minecraft:entity.player.levelup

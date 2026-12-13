@@ -1,0 +1,70 @@
+main:
+  title: '&#00ACFF[&fИнвестиции&#00ACFF]'
+  size: 45
+  frame: BLUE_STAINED_GLASS_PANE
+  filler: BLACK_STAINED_GLASS_PANE
+  info-slot: 4
+  top-slot: 40
+  bar-length: 20
+  info:
+    material: NETHER_STAR
+    name: '&#00ACFFВаша статистика'
+    lore:
+      - '&fОчки инвестиций: &#00ACFF%points%'
+      - '&fМесто: &#00ACFF%place%'
+      - '&fОжидаемая награда: &#00ACFF%reward% Мификов'
+      - '&fДо выплаты: &#00ACFF%countdown%'
+  top-button:
+    material: GOLDEN_HELMET
+    name: '&#00ACFF[&fТоп инвесторов&#00ACFF]'
+    lore: ['&fНажмите, чтобы открыть']
+  investment:
+    name: '&#00ACFF%name%'
+    lore:
+      - '%description%'
+      - ''
+      - '&fУровень: &#00ACFF%level%&f/%max%'
+      - '&fБонус: &#00ACFF+%bonus%'
+      - '%bar% &f%progress%/%required%'
+      - '&fЦена вложения: &#00ACFF%cost%'
+      - ''
+      - '&#00ACFF[ЛКМ] &fвложить x1'
+      - '&#00ACFF[Shift+ЛКМ] &fвложить x%shift_left%'
+      - '&#00ACFF[Shift+ПКМ] &fвложить x%shift_right%'
+  maxed:
+    name: '&#00ACFF%name% &f[MAX]'
+    lore:
+      - '%description%'
+      - ''
+      - '&fУровень: &#00ACFF%level%&f/%max%'
+      - '&fБонус: &#00ACFF+%bonus%'
+top:
+  title: '&#00ACFF[&fТоп инвесторов&#00ACFF]'
+  size: 54
+  frame: BLUE_STAINED_GLASS_PANE
+  filler: BLACK_STAINED_GLASS_PANE
+  head-slots: [13, 21, 22, 23, 29, 30, 31, 32, 33, 40]
+  personal-slot: 49
+  back-slot: 45
+  entry:
+    name: '&#00ACFF#%place% &f%player%'
+    lore:
+      - '&fОИ: &#00ACFF%points%'
+      - '&fДоля пула: &#00ACFF%share%%'
+      - '&fНаграда в 00:00: &#00ACFF%reward% Мификов'
+  empty:
+    material: SKELETON_SKULL
+    name: '&#00ACFF#%place% &fСвободно'
+    lore: []
+  personal:
+    name: '&#00ACFFВы: &f%player%'
+    lore:
+      - '&fОИ: &#00ACFF%points%'
+      - '&fМесто: &#00ACFF%place%'
+      - '&fДоля пула: &#00ACFF%share%%'
+      - '&fНаграда: &#00ACFF%reward% Мификов'
+      - '&fДо выплаты: &#00ACFF%countdown%'
+  back:
+    material: ARROW
+    name: '&#00ACFF[&fНазад&#00ACFF]'
+    lore: []

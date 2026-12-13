@@ -1,0 +1,43 @@
+# Ключ раздела = id инвестиции (латиница/цифры), используется в командах и плейсхолдерах.
+# type: GUNPOWDER, EXPERIENCE, BORDER
+# cost = цена одного вложения; cost-per-level прибавляется за каждый уровень
+# progress = вложений до следующего уровня: progress-base + уровень * progress-per-level
+# bonus = уровень * bonus-per-level (max-bonus: 0 = без ограничения)
+# level-up-commands выполняются от консоли: %level% %bonus%
+investments:
+  gunpowder:
+    type: GUNPOWDER
+    name: 'Порох'
+    description: ['&fШанс доп. пороха с криперов', '&f(кроме мобов из спавнеров)']
+    icon: GUNPOWDER
+    slot: 20
+    max-level: 30
+    cost: 25000
+    progress-base: 10
+    progress-per-level: 2
+    bonus-per-level: 3
+    bonus-suffix: '%'
+  experience:
+    type: EXPERIENCE
+    name: 'Опыт'
+    description: ['&fБольше опыта со всех мобов']
+    icon: EXPERIENCE_BOTTLE
+    slot: 22
+    max-level: 50
+    cost: 50000
+    progress-base: 10
+    progress-per-level: 2
+    bonus-per-level: 2
+    bonus-suffix: '%'
+  borders:
+    type: BORDER
+    name: 'Границы миров'
+    description: ['&fРасширяет границы трёх измерений']
+    icon: FILLED_MAP
+    slot: 24
+    max-level: 20
+    cost: 400000
+    progress-base: 10
+    progress-per-level: 3
+    # Радиус за уровень задаётся по мирам в config.yml -> world-border
+    bonus-suffix: ' бл. (Верхний мир)'
